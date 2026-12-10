@@ -106,7 +106,7 @@ shards:
 
   splay_tree_map:
     git: https://github.com/wyhaines/splay_tree_map.cr.git
-    version: 0.4.0
+    version: 1.0.0
 
   webdrivers:
     git: https://github.com/crystal-loot/webdrivers.cr.git
