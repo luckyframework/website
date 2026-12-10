@@ -2,7 +2,7 @@ name: Lucky Website CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
     branches: "*"
 
@@ -14,14 +14,10 @@ jobs:
       - uses: crystal-lang/install-crystal@v1
         with:
           crystal: latest
-      - name: Install shards
-        run: shards install
       - name: Format
         run: crystal tool format --check
-      - name: Build Ameba
-        run: crystal build -o bin/ameba lib/ameba/bin/ameba.cr
-      - name: Lint
-        run: ./bin/ameba
+      - name: Run Ameba Linter
+        uses: crystal-ameba/github-action@v1
   specs:
     runs-on: ubuntu-latest
     steps:
