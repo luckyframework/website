@@ -6,11 +6,11 @@ shards:
 
   awscr-s3:
     git: https://github.com/taylorfinnell/awscr-s3.git
-    version: 0.8.3
+    version: 0.12.0
 
   awscr-signer:
     git: https://github.com/taylorfinnell/awscr-signer.git
-    version: 0.8.2
+    version: 0.10.0
 
   backtracer:
     git: https://github.com/sija/backtracer.cr.git
@@ -58,7 +58,7 @@ shards:
 
   lexbor:
     git: https://github.com/kostya/lexbor.git
-    version: 3.1.3
+    version: 3.6.4
 
   lucky:
     git: https://github.com/luckyframework/lucky.git
@@ -102,11 +102,11 @@ shards:
 
   sitemapper:
     git: https://github.com/jwoertink/sitemapper.git
-    version: 0.9.0
+    version: 0.11.0
 
   splay_tree_map:
     git: https://github.com/wyhaines/splay_tree_map.cr.git
-    version: 0.4.0
+    version: 1.0.0
 
   webdrivers:
     git: https://github.com/crystal-loot/webdrivers.cr.git

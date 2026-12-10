@@ -44,14 +44,14 @@ hljs.registerLanguage('diff', diff);
 import plain from 'highlight.js/lib/languages/plaintext';
 hljs.registerLanguage('plain', plain);
 
-import docsearch from '@docsearch/js';
+import docsearch from '@docsearch/js/docsearch';
 
 document.addEventListener("turbo:load", function () {
 
   docsearch({
     container: '#docsearch',
     appId: 'P30IY9NAHF',
-    indexName: 'luckyframework',
+    indices: ['luckyframework'],
     apiKey: '5d744498cfdcf4d4340dc3751c5bfd5f',
   });
 

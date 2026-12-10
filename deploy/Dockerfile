@@ -1,4 +1,4 @@
-ARG CRYSTAL_VERSION=1.16.3
+ARG CRYSTAL_VERSION=1.22.3
 
 # Install Crystal shards (production set)
 FROM crystallang/crystal:$CRYSTAL_VERSION AS crystal_dependencies
